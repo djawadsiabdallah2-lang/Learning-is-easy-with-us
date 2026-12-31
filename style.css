@@ -430,7 +430,7 @@ button {
 
     background: var(--blue);
 
-    color: white;
+    color: red;
 
     padding: 11px 18px;
 
@@ -460,7 +460,7 @@ button {
 
     background: var(--orange);
 
-    color: white;
+    color: red;
 
     padding: 12px 20px;
 
